@@ -1,0 +1,74 @@
+{
+	"info": {
+		"_postman_id": "1098f545-9015-48ba-bb7e-285ce9c412b4",
+		"name": "School Management API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "53845547",
+		"_collection_link": "https://melissaarun9-5220818.postman.co/workspace/nahla-shaji's-Workspace~28d6b223-b500-4e7c-8501-e2793f5f8cf3/collection/53845547-1098f545-9015-48ba-bb7e-285ce9c412b4?action=share&source=collection_link&creator=53845547"
+	},
+	"item": [
+		{
+			"name": "http://localhost:3000/addSchool",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Loyola School\",\r\n    \"address\": \"Trivandrum, Kerala\",\r\n    \"latitude\": 8.4855,\r\n    \"longitude\": 76.9492\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/addSchool",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"addSchool"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3000/listSchools?latitude=9.9312&longitude=76.2673",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/listSchools?latitude=9.9312&longitude=76.2673",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"listSchools"
+					],
+					"query": [
+						{
+							"key": "latitude",
+							"value": "9.9312"
+						},
+						{
+							"key": "longitude",
+							"value": "76.2673"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
